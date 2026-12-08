@@ -3,7 +3,7 @@
 # Manoj Pasunoori
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=980&lines=Engineer+building+distributed+systems%2C+event-driven+platforms%2C+and+cloud-native+infrastructure." alt="Typing introduction" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=2800&pause=900&center=true&vCenter=true&width=980&lines=Data Engineer+building+distributed+systems%2C+event-driven+platforms%2C+and+cloud-native+infrastructure." alt="Typing introduction" />
 </p>
 
 <p>
@@ -37,24 +37,16 @@
 ### Languages & Programming
 ![Java](https://img.shields.io/badge/Java%2017-0A66C2?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-0A66C2?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-0A66C2?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0A66C2?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A66C2?style=flat-square&logo=javascript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-0A66C2?style=flat-square&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-0A66C2?style=flat-square&logo=gnubash&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-0A66C2?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-0A66C2?style=flat-square&logo=numpy&logoColor=white)
 
 ### Backend & Frontend
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203-E63946?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-E63946?style=flat-square&logo=springsecurity&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-E63946?style=flat-square&logo=dotnet&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-E63946?style=flat-square&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E63946?style=flat-square&logo=graphql&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-E63946?style=flat-square)
 ![React](https://img.shields.io/badge/React-E63946?style=flat-square&logo=react&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-E63946?style=flat-square&logo=angular&logoColor=white)
-![JWT/OAuth2](https://img.shields.io/badge/JWT%2FOAuth2-E63946?style=flat-square)
 
 ### Cloud & Infrastructure
 ![AWS](https://img.shields.io/badge/AWS-0A66C2?style=flat-square&logo=amazonwebservices&logoColor=white)
